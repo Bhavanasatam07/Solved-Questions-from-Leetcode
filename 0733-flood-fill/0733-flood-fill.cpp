@@ -20,8 +20,7 @@ public:
         dfs(row, col + 1, image, originalColor, color);
     }
 
-    vector<vector<int>> floodFill(vector<vector<int>>& image,
-                                  int sr, int sc, int color) {
+    vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
 
         int originalColor = image[sr][sc];
 
